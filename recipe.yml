@@ -64,11 +64,11 @@ config:
     avatar_space.settings:
       simpleConfigUpdate:
         top_toolbar: true
-        # Students are private: the staff with "View private people" and the
-        # student themselves (through the account their profile links to)
-        # see a student's profile, and so does School tutor for them.
-        private_people:
-          - student
+      # Students are private: the staff with "View private people" and the
+      # student themselves (through the account their profile links to)
+      # see a student's profile, and so does School tutor for them.
+      addPrivatePeople:
+        - student
     system.site:
       simpleConfigUpdate:
         # The front page is the dashboard of the person who is logged in.
