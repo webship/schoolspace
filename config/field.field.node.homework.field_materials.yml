@@ -1,0 +1,27 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_materials
+    - node.type.homework
+    - node.type.material
+id: node.homework.field_materials
+field_name: field_materials
+entity_type: node
+bundle: homework
+label: Materials
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      material: material
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

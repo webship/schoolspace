@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0869e3c6-b034-423b-9598-657e29632f6e
+  bundle: staff_member
+  default_langcode: en
+  depends:
+    0c1ac997-3bfd-4537-8a86-f543111be50b: taxonomy_term
+    b9b25c86-76a8-4d71-a371-150763c73331: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Ms Ana Silva'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /ms-ana-silva
+      langcode: en
+  field_about:
+    -
+      value: '<p>Teaches English and art in Grades 4 and 5, and runs the school library.</p>'
+      format: content_format
+  field_school_role:
+    -
+      value: teacher
+  field_subjects:
+    -
+      entity: 0c1ac997-3bfd-4537-8a86-f543111be50b
+    -
+      entity: b9b25c86-76a8-4d71-a371-150763c73331

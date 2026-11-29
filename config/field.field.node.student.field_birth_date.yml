@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_birth_date
+    - node.type.student
+  module:
+    - datetime
+id: node.student.field_birth_date
+field_name: field_birth_date
+entity_type: node
+bundle: student
+label: 'Birth date'
+description: 'The School tutor works out their age from it, to talk to them in the right way.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

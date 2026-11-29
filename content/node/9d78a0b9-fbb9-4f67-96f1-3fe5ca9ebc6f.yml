@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9d78a0b9-fbb9-4f67-96f1-3fe5ca9ebc6f
+  bundle: homework
+  default_langcode: en
+  depends:
+    f8c32d35-c067-4ca9-8d2c-2982335fb7ef: node
+    a3bef5a4-4bf5-4276-a94f-8f5a64476fb2: node
+    8a39ae6c-1f9c-487b-918d-f1b21236aa52: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Grow a bean'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /grow-bean
+      langcode: en
+  body:
+    -
+      value: '<p>Plant a bean in a cup of soil, water it, and draw it every two days. What changes first?</p>'
+      format: content_format
+      summary: ''
+  field_classes:
+    -
+      entity: f8c32d35-c067-4ca9-8d2c-2982335fb7ef
+  field_due_date:
+    -
+      value: '2027-01-27'
+  field_materials:
+    -
+      entity: a3bef5a4-4bf5-4276-a94f-8f5a64476fb2
+  field_subject:
+    -
+      entity: 8a39ae6c-1f9c-487b-918d-f1b21236aa52

@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: df919108-08f6-45dd-b5c6-6d4461a104a4
+  bundle: school_class
+  default_langcode: en
+  depends:
+    c7b9c219-fd3c-4e8b-86dc-1567a630264a: node
+    0869e3c6-b034-423b-9598-657e29632f6e: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Grade 5 Green'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /grade-5-green
+      langcode: en
+  field_about:
+    -
+      value: '<p>This term: fractions, the solar system, and writing short stories.</p>'
+      format: content_format
+  field_grade:
+    -
+      value: 5
+  field_teachers:
+    -
+      entity: c7b9c219-fd3c-4e8b-86dc-1567a630264a
+    -
+      entity: 0869e3c6-b034-423b-9598-657e29632f6e

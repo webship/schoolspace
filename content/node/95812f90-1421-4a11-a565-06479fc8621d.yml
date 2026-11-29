@@ -1,0 +1,51 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 95812f90-1421-4a11-a565-06479fc8621d
+  bundle: material
+  default_langcode: en
+  depends:
+    df919108-08f6-45dd-b5c6-6d4461a104a4: node
+    3c9e7ff2-10ef-42b0-9c55-1cce5b22674b: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Fractions: halves and quarters'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /fractions-halves-and-quarters
+      langcode: en
+  body:
+    -
+      value: '<p>A fraction is a part of a whole. Cut a pizza into 4 equal parts: each part is one quarter, and 2 quarters make one half.</p>'
+      format: content_format
+      summary: ''
+  field_classes:
+    -
+      entity: df919108-08f6-45dd-b5c6-6d4461a104a4
+  field_links:
+    -
+      uri: 'https://en.wikipedia.org/wiki/Fraction'
+      title: 'Fractions on Wikipedia'
+      options: {  }
+  field_subject:
+    -
+      entity: 3c9e7ff2-10ef-42b0-9c55-1cce5b22674b

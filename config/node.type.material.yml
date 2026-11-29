@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+name: 'Learning material'
+type: material
+description: 'Something a class learns from: a lesson, a worksheet, a link, a video.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

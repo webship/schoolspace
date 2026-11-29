@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_grade
+    - node.type.school_class
+  module:
+    - options
+id: node.school_class.field_grade
+field_name: field_grade
+entity_type: node
+bundle: school_class
+label: Grade
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_integer

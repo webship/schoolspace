@@ -1,0 +1,46 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a3bef5a4-4bf5-4276-a94f-8f5a64476fb2
+  bundle: material
+  default_langcode: en
+  depends:
+    f8c32d35-c067-4ca9-8d2c-2982335fb7ef: node
+    8a39ae6c-1f9c-487b-918d-f1b21236aa52: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'How plants grow'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /how-plants-grow
+      langcode: en
+  body:
+    -
+      value: '<p>A plant needs light, water, air and warmth to grow. Its roots drink water, and its leaves use sunlight to make food.</p>'
+      format: content_format
+      summary: ''
+  field_classes:
+    -
+      entity: f8c32d35-c067-4ca9-8d2c-2982335fb7ef
+  field_subject:
+    -
+      entity: 8a39ae6c-1f9c-487b-918d-f1b21236aa52

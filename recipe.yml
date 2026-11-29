@@ -1,0 +1,185 @@
+name: 'School Space'
+description: 'A private home on the web for a school: its classes, students and staff, the learning materials and homework of each class, and an avatar tutor that helps students learn at home and in class, and sends them to their teachers.'
+type: Site
+recipes:
+  - drupal_cms_site_template_base
+  # Webpage: the Webpage content type for the space's public and simple
+  # pages, built with Display Builder, and a contact form.
+  - modules/contrib/webpage/recipes/default
+# Every module whose configuration an action below changes is listed: recipe
+# validation does not count modules that come in as dependencies.
+install:
+  - block
+  - datetime
+  - file
+  - link
+  - node
+  - options
+  - system
+  - taxonomy
+  - text
+  - user
+  - views
+  - avatar
+  - ai
+  - ai_assistant_api
+  - ai_chatbot
+  - ai_avatar
+  - avatar_space
+  # The voice of the guide: ElevenLabs, a text to speech provider of Drupal AI.
+  - key
+  - elevenlabs
+  # The dashboards, built with Display Builder.
+  - display_builder
+  - webdashboard
+  - toolbar
+config:
+  strict: false
+  import:
+    # Optional config of modules a recipe installs is not created: the
+    # Display Builder profile the dashboards are built with.
+    display_builder:
+      - display_builder.profile.default
+  actions:
+    # The administration theme, Gin, is the theme of the whole space: the
+    # school's pages and the forms teachers use look the same.
+    system.theme:
+      simpleConfigUpdate:
+        default: gin
+    # The School Space logo and colors (Avatar Space), and the toolbar at the
+    # top: the left of the page is the tutor's chat.
+    gin.settings:
+      brandSpace: school
+      simpleConfigUpdate:
+        classic_toolbar: horizontal
+    avatar_space.settings:
+      simpleConfigUpdate:
+        top_toolbar: true
+        # Students are private: the staff with "View private people" and the
+        # student themselves (through the account their profile links to)
+        # see a student's profile, and so does School tutor for them.
+        private_people:
+          - student
+    system.site:
+      simpleConfigUpdate:
+        # The front page is the dashboard of the person who is logged in.
+        page.front: /admin/webdashboard
+        # The school's pages are private: people who are not signed in are
+        # asked to sign in.
+        page.403: /user/login
+    # Drupal CMS puts every new content type under the editorial workflow,
+    # where it starts as a draft. A school's classes, materials and homework
+    # are published as they are saved: the site starts with Page alone in
+    # the workflow. School Space is a site template, for a new site.
+    workflows.workflow.basic_editorial:
+      setProperties:
+        type_settings.entity_types.node:
+          - page
+    # Drupal CMS's content editors have a dashboard too. Administrators see
+    # every dashboard, theirs first.
+    ?user.role.content_editor:
+      grantPermissions:
+        - 'can view school_content_editor webdashboard'
+    # Everyone logs in to use the space, its avatar and its AI: after
+    # logging in, people land on the dashboard of their role.
+    # The ElevenLabs key is the Key module's "elevenlabs" key, read from the
+    # ELEVENLABS_API_KEY environment variable: no key is kept in configuration.
+    elevenlabs.settings:
+      simpleConfigUpdate:
+        api_key: elevenlabs
+    webdashboard.settings:
+      simpleConfigUpdate:
+        redirect_after_login: true
+    user.role.anonymous:
+      setProperties:
+        permissions:
+          - 'use klaro'
+    user.role.headteacher:
+      createIfNotExists:
+        id: headteacher
+        label: Headteacher
+      grantPermissions:
+        # Pages of the space, built with Display Builder (Webpage).
+        - 'create webpage content'
+        - 'edit any webpage content'
+        - 'delete any webpage content'
+        # Its dashboard, where its people land after they log in.
+        - 'can view school_headteacher webdashboard'
+        - 'access content'
+        - 'access content overview'
+        - 'access toolbar'
+        - 'view private people'
+        - 'talk to avatars'
+        - 'use avatar cameras'
+        - 'manage avatar memories'
+        - 'access deepchat api'
+        - 'create school_class content'
+        - 'edit any school_class content'
+        - 'delete any school_class content'
+        - 'create student content'
+        - 'edit any student content'
+        - 'delete any student content'
+        - 'create staff_member content'
+        - 'edit any staff_member content'
+        - 'delete any staff_member content'
+        - 'create material content'
+        - 'edit any material content'
+        - 'delete any material content'
+        - 'create homework content'
+        - 'edit any homework content'
+        - 'delete any homework content'
+        - 'create announcement content'
+        - 'edit any announcement content'
+        - 'delete any announcement content'
+        - 'access taxonomy overview'
+        - 'create terms in subject'
+        - 'edit terms in subject'
+        - 'delete terms in subject'
+    user.role.teacher:
+      createIfNotExists:
+        id: teacher
+        label: Teacher
+      grantPermissions:
+        # Its dashboard, where its people land after they log in.
+        - 'can view school_teacher webdashboard'
+        - 'access content'
+        - 'access content overview'
+        - 'access toolbar'
+        - 'view private people'
+        - 'talk to avatars'
+        - 'use avatar cameras'
+        - 'manage avatar memories'
+        - 'access deepchat api'
+        - 'create material content'
+        - 'edit any material content'
+        - 'delete any material content'
+        - 'create homework content'
+        - 'edit any homework content'
+        - 'delete any homework content'
+        - 'create announcement content'
+        - 'edit any announcement content'
+        - 'delete any announcement content'
+        - 'create student content'
+        - 'edit any student content'
+        - 'edit any school_class content'
+    user.role.student:
+      createIfNotExists:
+        id: student
+        label: Student
+      grantPermissions:
+        # Its dashboard, where its people land after they log in.
+        - 'can view school_student webdashboard'
+        - 'access content'
+        - 'talk to avatars'
+        - 'use avatar cameras'
+        - 'access deepchat api'
+    user.role.parent:
+      createIfNotExists:
+        id: parent
+        label: Parent
+      grantPermissions:
+        # Its dashboard, where its people land after they log in.
+        - 'can view school_parent webdashboard'
+        - 'access content'
+        - 'talk to avatars'
+        - 'access deepchat api'

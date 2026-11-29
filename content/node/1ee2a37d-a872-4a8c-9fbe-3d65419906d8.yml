@@ -1,0 +1,39 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1ee2a37d-a872-4a8c-9fbe-3d65419906d8
+  bundle: staff_member
+  default_langcode: en
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Ms Emma Clarke'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /ms-emma-clarke
+      langcode: en
+  field_about:
+    -
+      value: '<p>The headteacher. Her door is open on Monday mornings for students and families.</p>'
+      format: content_format
+  field_school_role:
+    -
+      value: headteacher

@@ -1,0 +1,58 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - display_builder.profile.default
+  module:
+    - ui_patterns
+id: school_parent
+admin_label: Parent
+category: 'School Space'
+frontend: false
+weight: -4
+profile: default
+sources:
+  -
+    node_id: school_parent_layout
+    source_id: component
+    source:
+      component:
+        component_id: 'webdashboard:dashboard_two_one'
+        props:
+          reverse:
+            source_id: checkbox
+            source:
+              value: false
+        slots:
+          one:
+            sources:
+              -
+                node_id: school_parent_welcome
+                source_id: block
+                source:
+                  plugin_id: 'webdashboard_item:welcome'
+                  'webdashboard_item:welcome':
+                    label: ''
+                    label_display: '0'
+          two:
+            sources: {  }
+          three:
+            sources:
+              -
+                node_id: school_parent_school_announcements_embed_1
+                source_id: block
+                source:
+                  plugin_id: 'webdashboard_item:view_embed'
+                  'webdashboard_item:view_embed':
+                    label: 'From the school'
+                    label_display: visible
+                    view: 'school_announcements:embed_1'
+              -
+                node_id: school_parent_school_homework_embed_1
+                source_id: block
+                source:
+                  plugin_id: 'webdashboard_item:view_embed'
+                  'webdashboard_item:view_embed':
+                    label: Homework
+                    label_display: visible
+                    view: 'school_homework:embed_1'

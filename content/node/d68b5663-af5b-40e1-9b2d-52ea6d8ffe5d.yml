@@ -1,0 +1,46 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d68b5663-af5b-40e1-9b2d-52ea6d8ffe5d
+  bundle: material
+  default_langcode: en
+  depends:
+    df919108-08f6-45dd-b5c6-6d4461a104a4: node
+    0c1ac997-3bfd-4537-8a86-f543111be50b: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Writing a short story'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /writing-short-story
+      langcode: en
+  body:
+    -
+      value: '<p>A good story has a beginning, a problem in the middle and an end where the problem is solved. Give your character something they want.</p>'
+      format: content_format
+      summary: ''
+  field_classes:
+    -
+      entity: df919108-08f6-45dd-b5c6-6d4461a104a4
+  field_subject:
+    -
+      entity: 0c1ac997-3bfd-4537-8a86-f543111be50b

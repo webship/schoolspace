@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+name: 'Staff member'
+type: staff_member
+description: 'Someone who works at the school: the headteacher, a teacher, a counselor.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

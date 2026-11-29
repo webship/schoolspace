@@ -1,0 +1,26 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_attachments
+    - node.type.material
+  module:
+    - file
+id: node.material.field_attachments
+field_name: field_attachments
+entity_type: node
+bundle: material
+label: Files
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: 'school/[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'pdf doc docx odt ppt pptx odp xls xlsx ods txt png jpg jpeg'
+  max_filesize: '20 MB'
+  description_field: true
+field_type: file

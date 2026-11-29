@@ -1,0 +1,27 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_subjects
+    - node.type.staff_member
+    - taxonomy.vocabulary.subject
+id: node.staff_member.field_subjects
+field_name: field_subjects
+entity_type: node
+bundle: staff_member
+label: Subjects
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      subject: subject
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

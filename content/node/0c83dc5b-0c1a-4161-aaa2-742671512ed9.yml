@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0c83dc5b-0c1a-4161-aaa2-742671512ed9
+  bundle: student
+  default_langcode: en
+  depends:
+    f8c32d35-c067-4ca9-8d2c-2982335fb7ef: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Lucas Moreau'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /lucas-moreau
+      langcode: en
+  field_about:
+    -
+      value: '<p>Curious about animals. Learning the times tables and likes quizzes.</p>'
+      format: content_format
+  field_birth_date:
+    -
+      value: '2017-01-25'
+  field_school_class:
+    -
+      entity: f8c32d35-c067-4ca9-8d2c-2982335fb7ef

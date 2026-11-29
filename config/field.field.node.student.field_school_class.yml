@@ -1,0 +1,27 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_school_class
+    - node.type.school_class
+    - node.type.student
+id: node.student.field_school_class
+field_name: field_school_class
+entity_type: node
+bundle: student
+label: Class
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      school_class: school_class
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

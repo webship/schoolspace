@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+name: Homework
+type: homework
+description: 'Work a class does at home, with the day it is due.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

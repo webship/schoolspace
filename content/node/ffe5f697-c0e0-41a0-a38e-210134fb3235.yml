@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ffe5f697-c0e0-41a0-a38e-210134fb3235
+  bundle: announcement
+  default_langcode: en
+  depends:
+    df919108-08f6-45dd-b5c6-6d4461a104a4: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: "Parents' evening"
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /parents-evening
+      langcode: en
+  body:
+    -
+      value: '<p>Meet the Grade 5 Green teachers on 4 February, from 17:00 to 19:00.</p>'
+      format: content_format
+      summary: ''
+  field_classes:
+    -
+      entity: df919108-08f6-45dd-b5c6-6d4461a104a4

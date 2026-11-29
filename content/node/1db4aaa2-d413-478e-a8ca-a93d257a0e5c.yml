@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1db4aaa2-d413-478e-a8ca-a93d257a0e5c
+  bundle: student
+  default_langcode: en
+  depends:
+    f8c32d35-c067-4ca9-8d2c-2982335fb7ef: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Maya Johnson'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /maya-johnson
+      langcode: en
+  field_about:
+    -
+      value: '<p>Loves music and drawing. Remembers things best with songs and rhymes.</p>'
+      format: content_format
+  field_birth_date:
+    -
+      value: '2017-09-10'
+  field_school_class:
+    -
+      entity: f8c32d35-c067-4ca9-8d2c-2982335fb7ef

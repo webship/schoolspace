@@ -1,0 +1,21 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_about
+    - node.type.student
+  module:
+    - text
+id: node.student.field_about
+field_name: field_about
+entity_type: node
+bundle: student
+label: About
+description: 'What they like, what they find hard, how they like to be helped. The School tutor reads it.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

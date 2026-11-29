@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+name: Class
+type: school_class
+description: 'A class of students, with its teachers and what it learns this term.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

@@ -1,0 +1,27 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_classes
+    - node.type.announcement
+    - node.type.school_class
+id: node.announcement.field_classes
+field_name: field_classes
+entity_type: node
+bundle: announcement
+label: 'For classes'
+description: 'Leave it empty for the whole school.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      school_class: school_class
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

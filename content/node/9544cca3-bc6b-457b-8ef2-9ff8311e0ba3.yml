@@ -1,0 +1,46 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9544cca3-bc6b-457b-8ef2-9ff8311e0ba3
+  bundle: material
+  default_langcode: en
+  depends:
+    f8c32d35-c067-4ca9-8d2c-2982335fb7ef: node
+    3c9e7ff2-10ef-42b0-9c55-1cce5b22674b: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Times tables up to 10'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /times-tables-10
+      langcode: en
+  body:
+    -
+      value: '<p>A times table is counting in equal steps. The 5 times table goes 5, 10, 15, 20: every answer ends in 5 or 0.</p>'
+      format: content_format
+      summary: ''
+  field_classes:
+    -
+      entity: f8c32d35-c067-4ca9-8d2c-2982335fb7ef
+  field_subject:
+    -
+      entity: 3c9e7ff2-10ef-42b0-9c55-1cce5b22674b

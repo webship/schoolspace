@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 045e2791-8d92-4ca1-89ac-ddbd8a3bab82
+  bundle: homework
+  default_langcode: en
+  depends:
+    f8c32d35-c067-4ca9-8d2c-2982335fb7ef: node
+    9544cca3-bc6b-457b-8ef2-9ff8311e0ba3: node
+    3c9e7ff2-10ef-42b0-9c55-1cce5b22674b: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Times tables practice'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /times-tables-practice
+      langcode: en
+  body:
+    -
+      value: '<p>Practise the 6, 7 and 8 times tables for ten minutes each day. Ask someone at home to quiz you.</p>'
+      format: content_format
+      summary: ''
+  field_classes:
+    -
+      entity: f8c32d35-c067-4ca9-8d2c-2982335fb7ef
+  field_due_date:
+    -
+      value: '2027-01-12'
+  field_materials:
+    -
+      entity: 9544cca3-bc6b-457b-8ef2-9ff8311e0ba3
+  field_subject:
+    -
+      entity: 3c9e7ff2-10ef-42b0-9c55-1cce5b22674b

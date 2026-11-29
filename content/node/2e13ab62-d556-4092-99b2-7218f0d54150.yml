@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2e13ab62-d556-4092-99b2-7218f0d54150
+  bundle: homework
+  default_langcode: en
+  depends:
+    df919108-08f6-45dd-b5c6-6d4461a104a4: node
+    95812f90-1421-4a11-a565-06479fc8621d: node
+    3c9e7ff2-10ef-42b0-9c55-1cce5b22674b: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Fractions worksheet'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /fractions-worksheet
+      langcode: en
+  body:
+    -
+      value: '<p>Shade one half of each shape, then one quarter. Write the fraction under each one.</p>'
+      format: content_format
+      summary: ''
+  field_classes:
+    -
+      entity: df919108-08f6-45dd-b5c6-6d4461a104a4
+  field_due_date:
+    -
+      value: '2027-01-13'
+  field_materials:
+    -
+      entity: 95812f90-1421-4a11-a565-06479fc8621d
+  field_subject:
+    -
+      entity: 3c9e7ff2-10ef-42b0-9c55-1cce5b22674b

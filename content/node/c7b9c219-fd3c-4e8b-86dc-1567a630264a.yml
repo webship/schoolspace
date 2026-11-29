@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c7b9c219-fd3c-4e8b-86dc-1567a630264a
+  bundle: staff_member
+  default_langcode: en
+  depends:
+    3c9e7ff2-10ef-42b0-9c55-1cce5b22674b: taxonomy_term
+    8a39ae6c-1f9c-487b-918d-f1b21236aa52: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Mr David Kim'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /mr-david-kim
+      langcode: en
+  field_about:
+    -
+      value: '<p>Teaches mathematics and science in Grade 5. Ask him about the planets.</p>'
+      format: content_format
+  field_school_role:
+    -
+      value: teacher
+  field_subjects:
+    -
+      entity: 3c9e7ff2-10ef-42b0-9c55-1cce5b22674b
+    -
+      entity: 8a39ae6c-1f9c-487b-918d-f1b21236aa52

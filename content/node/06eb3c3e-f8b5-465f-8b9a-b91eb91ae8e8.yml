@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 06eb3c3e-f8b5-465f-8b9a-b91eb91ae8e8
+  bundle: student
+  default_langcode: en
+  depends:
+    df919108-08f6-45dd-b5c6-6d4461a104a4: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Noah Bennett'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /noah-bennett
+      langcode: en
+  field_about:
+    -
+      value: '<p>Loves space and football. Finds fractions hard and learns best with drawings and examples.</p>'
+      format: content_format
+  field_birth_date:
+    -
+      value: '2016-03-14'
+  field_school_class:
+    -
+      entity: df919108-08f6-45dd-b5c6-6d4461a104a4

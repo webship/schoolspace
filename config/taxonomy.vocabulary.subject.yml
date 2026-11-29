@@ -1,0 +1,8 @@
+langcode: en
+status: true
+dependencies: {  }
+name: Subjects
+vid: subject
+description: 'The subjects the school teaches.'
+weight: 0
+new_revision: false

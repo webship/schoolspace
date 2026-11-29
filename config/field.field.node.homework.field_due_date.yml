@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_due_date
+    - node.type.homework
+  module:
+    - datetime
+id: node.homework.field_due_date
+field_name: field_due_date
+entity_type: node
+bundle: homework
+label: Due
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

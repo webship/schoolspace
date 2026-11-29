@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6559ce75-f0b7-4ff7-bfda-07568c3f690c
+  bundle: homework
+  default_langcode: en
+  depends:
+    df919108-08f6-45dd-b5c6-6d4461a104a4: node
+    3684f97f-1312-43fa-849a-6e63ec32b93c: node
+    8a39ae6c-1f9c-487b-918d-f1b21236aa52: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Planet fact cards'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /planet-fact-cards
+      langcode: en
+  body:
+    -
+      value: '<p>Make a fact card for two planets: their size, their distance from the Sun and one surprising fact.</p>'
+      format: content_format
+      summary: ''
+  field_classes:
+    -
+      entity: df919108-08f6-45dd-b5c6-6d4461a104a4
+  field_due_date:
+    -
+      value: '2027-01-20'
+  field_materials:
+    -
+      entity: 3684f97f-1312-43fa-849a-6e63ec32b93c
+  field_subject:
+    -
+      entity: 8a39ae6c-1f9c-487b-918d-f1b21236aa52

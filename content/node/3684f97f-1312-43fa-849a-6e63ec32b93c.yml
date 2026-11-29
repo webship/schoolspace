@@ -1,0 +1,51 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3684f97f-1312-43fa-849a-6e63ec32b93c
+  bundle: material
+  default_langcode: en
+  depends:
+    df919108-08f6-45dd-b5c6-6d4461a104a4: node
+    8a39ae6c-1f9c-487b-918d-f1b21236aa52: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'The solar system'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /solar-system
+      langcode: en
+  body:
+    -
+      value: '<p>Eight planets travel around the Sun. The four closest are small and rocky; the four farthest are giants made mostly of gas and ice.</p>'
+      format: content_format
+      summary: ''
+  field_classes:
+    -
+      entity: df919108-08f6-45dd-b5c6-6d4461a104a4
+  field_links:
+    -
+      uri: 'https://en.wikipedia.org/wiki/Solar_System'
+      title: 'The Solar System on Wikipedia'
+      options: {  }
+  field_subject:
+    -
+      entity: 8a39ae6c-1f9c-487b-918d-f1b21236aa52
