@@ -13,6 +13,20 @@ weight: -15
 profile: default
 sources:
   -
+    node_id: school_content_editor_space_cards
+    source_id: block
+    source:
+      plugin_id: 'webdashboard_item:space_cards'
+      'webdashboard_item:space_cards':
+        label: ''
+        label_display: '0'
+        links:
+          announcement: /school/announcements
+          school_class: /school/classes
+          homework: /school
+          material: /school/materials
+          staff_member: /school/staff
+  -
     node_id: school_content_editor_layout
     source_id: component
     source:
