@@ -102,6 +102,18 @@ key, or when ElevenLabs fails, the guide speaks with the browser's voice.
 Change the voice, or turn it off, under *Drupal AI voice* on the avatar's
 settings.
 
+## Avatar Agent
+
+The School tutor does the school's small jobs for a teacher, by voice, with
+almost no keyboard or mouse. Each action is a plain change of the school's
+content the teacher may also make by hand, and the tutor asks for a yes first
+(the action tools of [AI Avatar](https://www.drupal.org/project/ai_avatar)):
+
+- **Teacher** and **Headteacher**
+  - "Set homework": create Homework (subject, classes, due date, materials).
+  - "Post an announcement": create an Announcement for classes.
+  - "Share a material": create a Material (subject, classes, links).
+
 ## Requirements
 
 Drupal CMS 2 (Drupal 11.4 or 12), [Drupal AI](https://www.drupal.org/project/ai),

@@ -12,6 +12,48 @@ dependencies:
     - ai_avatar
 third_party_settings:
   ai_avatar:
+    actions:
+      -
+        id: set_homework
+        label: 'Set homework'
+        operation: create
+        bundle: homework
+        roles:
+          - teacher
+          - headteacher
+        fields:
+          - body
+          - field_subject
+          - field_classes
+          - field_due_date
+          - field_materials
+        user_field: ''
+      -
+        id: post_announcement
+        label: 'Post an announcement'
+        operation: create
+        bundle: announcement
+        roles:
+          - teacher
+          - headteacher
+        fields:
+          - body
+          - field_classes
+        user_field: ''
+      -
+        id: share_material
+        label: 'Share a material'
+        operation: create
+        bundle: material
+        roles:
+          - teacher
+          - headteacher
+        fields:
+          - body
+          - field_subject
+          - field_classes
+          - field_links
+        user_field: ''
     speech:
       provider_model: elevenlabs__eleven_multilingual_v2
       voice: 'Rajab Natshah - Tech Explainer :: flyp4UeUiVSc0DghIDli'
