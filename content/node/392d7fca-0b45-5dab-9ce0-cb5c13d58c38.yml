@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 392d7fca-0b45-5dab-9ce0-cb5c13d58c38
+  bundle: student
+  default_langcode: en
+  depends:
+    5203398f-eea9-5ef2-9f09-31164da5b16b: node
+    7e68d5ae-16ce-5c65-9cbb-74e3c79d48be: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Yusuf Nasser
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_school_class:
+    - entity: 5203398f-eea9-5ef2-9f09-31164da5b16b
+  field_birth_date:
+    - value: '2018-01-12'
+  field_about:
+    - value: <p>A Grade 2 student.</p>
+      format: content_format
+  field_account:
+    - entity: 7e68d5ae-16ce-5c65-9cbb-74e3c79d48be

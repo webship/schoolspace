@@ -1,0 +1,30 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1d4e48fd-b364-578a-83c7-20151a40f26f
+  bundle: student
+  default_langcode: en
+  depends:
+    b7990b02-462f-55d7-9aa7-09a7e5c950dc: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Ella Rossi
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_school_class:
+    - entity: b7990b02-462f-55d7-9aa7-09a7e5c950dc
+  field_birth_date:
+    - value: '2014-06-13'
+  field_about:
+    - value: <p>A Grade 6 student.</p>
+      format: content_format

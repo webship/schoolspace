@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: e12ff16e-6b80-5600-be64-a9e02e778e07
+  default_langcode: en
+default:
+  name:
+    - value: rania.khalil
+  mail:
+    - value: rania.khalil@example.com
+  init:
+    - value: rania.khalil@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: parent

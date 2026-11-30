@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 246ea99c-e81b-5410-a269-1fd767ce4749
+  bundle: student
+  default_langcode: en
+  depends:
+    58028aa6-2efd-5f85-9ed6-488e3b94376a: node
+    2fd2d3f7-1aa5-5ac4-b9d0-7fb028ddc1bd: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Adam Smith
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_school_class:
+    - entity: 58028aa6-2efd-5f85-9ed6-488e3b94376a
+  field_birth_date:
+    - value: '2019-01-12'
+  field_about:
+    - value: <p>A Grade 1 student.</p>
+      format: content_format
+  field_account:
+    - entity: 2fd2d3f7-1aa5-5ac4-b9d0-7fb028ddc1bd

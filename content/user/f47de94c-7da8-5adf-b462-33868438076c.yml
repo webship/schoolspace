@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: f47de94c-7da8-5adf-b462-33868438076c
+  default_langcode: en
+default:
+  name:
+    - value: sara.okoye
+  mail:
+    - value: sara.okoye@example.com
+  init:
+    - value: sara.okoye@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: teacher

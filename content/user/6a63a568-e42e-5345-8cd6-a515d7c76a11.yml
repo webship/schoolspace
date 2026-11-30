@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 6a63a568-e42e-5345-8cd6-a515d7c76a11
+  default_langcode: en
+default:
+  name:
+    - value: jad.smith
+  mail:
+    - value: jad.smith@example.com
+  init:
+    - value: jad.smith@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: student

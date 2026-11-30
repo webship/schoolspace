@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 926804c3-92c2-561d-8fce-386517e43e73
+  bundle: homework
+  default_langcode: en
+  depends:
+    d3089d3e-29e9-45b5-9000-637de4632be9: taxonomy_term
+    b8d4374d-f4e6-509e-81c2-91c2b4702c0e: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Write a program that sorts names
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>Write a program that sorts names. Hand it in to your teacher by the due date; ask the School tutor for hints.</p>
+      format: content_format
+  field_subject:
+    - entity: d3089d3e-29e9-45b5-9000-637de4632be9
+  field_classes:
+    - entity: b8d4374d-f4e6-509e-81c2-91c2b4702c0e
+  field_due_date:
+    - value: '2026-12-14'

@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: e1f06f94-2562-5fa4-8ade-b9e0c0f752fd
+  default_langcode: en
+default:
+  name:
+    - value: tariq.odeh
+  mail:
+    - value: tariq.odeh@example.com
+  init:
+    - value: tariq.odeh@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: student

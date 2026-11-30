@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 4a357667-3f9d-554a-ab6e-f04023925fba
+  default_langcode: en
+default:
+  name:
+    - value: omar.haddad
+  mail:
+    - value: omar.haddad@example.com
+  init:
+    - value: omar.haddad@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: teacher

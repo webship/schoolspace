@@ -1,0 +1,30 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 86122df0-4ae1-55bf-a04d-7fd63b305009
+  bundle: student
+  default_langcode: en
+  depends:
+    aa83d61d-fd60-5a8c-9287-ba938bf72a55: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Finn Wilson
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_school_class:
+    - entity: aa83d61d-fd60-5a8c-9287-ba938bf72a55
+  field_birth_date:
+    - value: '2008-06-13'
+  field_about:
+    - value: <p>A Grade 12 student.</p>
+      format: content_format

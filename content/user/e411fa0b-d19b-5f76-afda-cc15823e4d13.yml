@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: e411fa0b-d19b-5f76-afda-cc15823e4d13
+  default_langcode: en
+default:
+  name:
+    - value: dana.martin
+  mail:
+    - value: dana.martin@example.com
+  init:
+    - value: dana.martin@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: student

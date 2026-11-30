@@ -7,41 +7,32 @@ _meta:
   depends:
     c38d31f0-d510-4734-96ef-4b4ffe80aea1: taxonomy_term
     42c63e5e-f5ae-4152-838e-dbf0dc3e9369: taxonomy_term
+    e6f30385-92d9-50f3-87f9-49ca506aef2c: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Mr Tom Becker'
+    - value: Mr Tom Becker
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /mr-tom-becker
+    - alias: /mr-tom-becker
       langcode: en
   field_about:
-    -
-      value: '<p>Teaches physical education and music, and leads the school choir.</p>'
+    - value: <p>Teaches physical education and music, and leads the school choir.</p>
       format: content_format
   field_school_role:
-    -
-      value: teacher
+    - value: teacher
   field_subjects:
-    -
-      entity: c38d31f0-d510-4734-96ef-4b4ffe80aea1
-    -
-      entity: 42c63e5e-f5ae-4152-838e-dbf0dc3e9369
+    - entity: c38d31f0-d510-4734-96ef-4b4ffe80aea1
+    - entity: 42c63e5e-f5ae-4152-838e-dbf0dc3e9369
+  field_account:
+    - entity: e6f30385-92d9-50f3-87f9-49ca506aef2c

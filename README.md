@@ -102,6 +102,24 @@ key, or when ElevenLabs fails, the guide speaks with the browser's voice.
 Change the voice, or turn it off, under *Drupal AI voice* on the avatar's
 settings.
 
+## Demo content
+
+The template comes with a small school to try it with: a class for each grade
+from 1 to 12, two students in each, the staff (a headteacher, teachers, a
+counselor and teaching assistants), homework, materials and announcements.
+
+Test users, with no password: log in as one with `drush uli NAME`, or set a
+password first. Delete them, or block them, before the school goes live.
+
+- Headteacher: `emma.clarke`
+- Teachers: `ana.silva`, `david.kim`, `tom.becker`, `omar.haddad`,
+  `laila.nasser`, `ben.ortiz`, `sara.okoye`; teaching assistants `hana.saleh`
+  and `leo.park`; counselor `priya.shah`
+- Students (one per grade), such as `rami.martin` and `karim.smith`
+  (`drush user:list --roles=student` lists them all)
+- Parents: `rania.khalil`, `mark.smith`, `huda.haddad`, `jane.brown`,
+  `fadi.nasser`, `luca.rossi`
+
 ## Avatar Agent
 
 The School tutor does the school's small jobs for a teacher, by voice, with

@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 7dfeacfa-7539-5f00-82b6-908ff60dc9fa
+  default_langcode: en
+default:
+  name:
+    - value: luca.rossi
+  mail:
+    - value: luca.rossi@example.com
+  init:
+    - value: luca.rossi@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: parent

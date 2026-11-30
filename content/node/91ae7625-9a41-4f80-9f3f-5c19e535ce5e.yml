@@ -4,36 +4,30 @@ _meta:
   uuid: 91ae7625-9a41-4f80-9f3f-5c19e535ce5e
   bundle: staff_member
   default_langcode: en
+  depends:
+    c8cd3918-77ad-5336-94e0-fff1e8b4b553: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Ms Priya Shah'
+    - value: Ms Priya Shah
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /ms-priya-shah
+    - alias: /ms-priya-shah
       langcode: en
   field_about:
-    -
-      value: '<p>The school counselor. Students can talk to her about anything that worries them.</p>'
+    - value: <p>The school counselor. Students can talk to her about anything that worries them.</p>
       format: content_format
   field_school_role:
-    -
-      value: counselor
+    - value: counselor
+  field_account:
+    - entity: c8cd3918-77ad-5336-94e0-fff1e8b4b553

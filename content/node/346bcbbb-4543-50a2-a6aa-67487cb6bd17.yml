@@ -1,0 +1,35 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 346bcbbb-4543-50a2-a6aa-67487cb6bd17
+  bundle: staff_member
+  default_langcode: en
+  depends:
+    3c9e7ff2-10ef-42b0-9c55-1cce5b22674b: taxonomy_term
+    d3089d3e-29e9-45b5-9000-637de4632be9: taxonomy_term
+    4a357667-3f9d-554a-ab6e-f04023925fba: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Mr Omar Haddad
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_school_role:
+    - value: teacher
+  field_subjects:
+    - entity: 3c9e7ff2-10ef-42b0-9c55-1cce5b22674b
+    - entity: d3089d3e-29e9-45b5-9000-637de4632be9
+  field_account:
+    - entity: 4a357667-3f9d-554a-ab6e-f04023925fba
+  field_about:
+    - value: <p>Teaches Mathematics and Computing at the school.</p>
+      format: content_format

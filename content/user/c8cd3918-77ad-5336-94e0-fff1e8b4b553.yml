@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: c8cd3918-77ad-5336-94e0-fff1e8b4b553
+  default_langcode: en
+default:
+  name:
+    - value: priya.shah
+  mail:
+    - value: priya.shah@example.com
+  init:
+    - value: priya.shah@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: teacher

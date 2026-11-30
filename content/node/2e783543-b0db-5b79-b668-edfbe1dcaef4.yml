@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2e783543-b0db-5b79-b668-edfbe1dcaef4
+  bundle: student
+  default_langcode: en
+  depends:
+    65fcfe0a-be4c-5c13-905c-6302e8506da5: node
+    e411fa0b-d19b-5f76-afda-cc15823e4d13: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Dana Martin
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_school_class:
+    - entity: 65fcfe0a-be4c-5c13-905c-6302e8506da5
+  field_birth_date:
+    - value: '2009-01-12'
+  field_about:
+    - value: <p>A Grade 11 student.</p>
+      format: content_format
+  field_account:
+    - entity: e411fa0b-d19b-5f76-afda-cc15823e4d13

@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: b758a6d1-def3-5da8-a8c0-62a259dca8d1
+  default_langcode: en
+default:
+  name:
+    - value: karim.smith
+  mail:
+    - value: karim.smith@example.com
+  init:
+    - value: karim.smith@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: student

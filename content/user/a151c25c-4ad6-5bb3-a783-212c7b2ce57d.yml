@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: a151c25c-4ad6-5bb3-a783-212c7b2ce57d
+  default_langcode: en
+default:
+  name:
+    - value: david.kim
+  mail:
+    - value: david.kim@example.com
+  init:
+    - value: david.kim@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: teacher

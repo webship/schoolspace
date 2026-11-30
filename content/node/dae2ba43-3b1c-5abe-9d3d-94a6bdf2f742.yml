@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: dae2ba43-3b1c-5abe-9d3d-94a6bdf2f742
+  bundle: student
+  default_langcode: en
+  depends:
+    723980c9-19b1-5ecd-b634-e53c3751fe2f: node
+    fe2fd1d5-308f-5439-89db-e911ac03bd8f: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Rami Martin
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_school_class:
+    - entity: 723980c9-19b1-5ecd-b634-e53c3751fe2f
+  field_birth_date:
+    - value: '2013-01-12'
+  field_about:
+    - value: <p>A Grade 7 student.</p>
+      format: content_format
+  field_account:
+    - entity: fe2fd1d5-308f-5439-89db-e911ac03bd8f

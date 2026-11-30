@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8ea591ef-7024-5799-aa44-a69ecb2fb22a
+  bundle: student
+  default_langcode: en
+  depends:
+    d34a2c42-3ad2-5525-bbd8-de81acd1e54a: node
+    b758a6d1-def3-5da8-a8c0-62a259dca8d1: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Karim Smith
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_school_class:
+    - entity: d34a2c42-3ad2-5525-bbd8-de81acd1e54a
+  field_birth_date:
+    - value: '2015-01-12'
+  field_about:
+    - value: <p>A Grade 5 student.</p>
+      format: content_format
+  field_account:
+    - entity: b758a6d1-def3-5da8-a8c0-62a259dca8d1

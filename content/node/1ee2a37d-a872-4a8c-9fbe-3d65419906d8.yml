@@ -4,36 +4,30 @@ _meta:
   uuid: 1ee2a37d-a872-4a8c-9fbe-3d65419906d8
   bundle: staff_member
   default_langcode: en
+  depends:
+    24d494b5-a4ab-55af-b4ad-fc779b83c10b: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Ms Emma Clarke'
+    - value: Ms Emma Clarke
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /ms-emma-clarke
+    - alias: /ms-emma-clarke
       langcode: en
   field_about:
-    -
-      value: '<p>The headteacher. Her door is open on Monday mornings for students and families.</p>'
+    - value: <p>The headteacher. Her door is open on Monday mornings for students and families.</p>
       format: content_format
   field_school_role:
-    -
-      value: headteacher
+    - value: headteacher
+  field_account:
+    - entity: 24d494b5-a4ab-55af-b4ad-fc779b83c10b

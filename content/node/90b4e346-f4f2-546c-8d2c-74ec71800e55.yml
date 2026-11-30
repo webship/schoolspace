@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 90b4e346-f4f2-546c-8d2c-74ec71800e55
+  bundle: homework
+  default_langcode: en
+  depends:
+    0c1ac997-3bfd-4537-8a86-f543111be50b: taxonomy_term
+    4da50847-a1d8-59c1-a8f9-93f0f5caf0a1: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Read a short story and draw the ending
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>Read a short story and draw the ending. Hand it in to your teacher by the due date; ask the School tutor for hints.</p>
+      format: content_format
+  field_subject:
+    - entity: 0c1ac997-3bfd-4537-8a86-f543111be50b
+  field_classes:
+    - entity: 4da50847-a1d8-59c1-a8f9-93f0f5caf0a1
+  field_due_date:
+    - value: '2026-12-09'

@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 9c70d387-219e-5e23-9e8b-fee7c41695d7
+  default_langcode: en
+default:
+  name:
+    - value: huda.haddad
+  mail:
+    - value: huda.haddad@example.com
+  init:
+    - value: huda.haddad@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: parent

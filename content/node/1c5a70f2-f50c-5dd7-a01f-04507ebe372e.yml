@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1c5a70f2-f50c-5dd7-a01f-04507ebe372e
+  bundle: student
+  default_langcode: en
+  depends:
+    4b3c1c4d-5801-5c69-baff-2d611eab67e3: node
+    6a63a568-e42e-5345-8cd6-a515d7c76a11: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Jad Smith
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_school_class:
+    - entity: 4b3c1c4d-5801-5c69-baff-2d611eab67e3
+  field_birth_date:
+    - value: '2011-01-12'
+  field_about:
+    - value: <p>A Grade 9 student.</p>
+      format: content_format
+  field_account:
+    - entity: 6a63a568-e42e-5345-8cd6-a515d7c76a11

@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: fe2fd1d5-308f-5439-89db-e911ac03bd8f
+  default_langcode: en
+default:
+  name:
+    - value: rami.martin
+  mail:
+    - value: rami.martin@example.com
+  init:
+    - value: rami.martin@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: student

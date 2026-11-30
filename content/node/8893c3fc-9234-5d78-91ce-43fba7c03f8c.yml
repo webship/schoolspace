@@ -1,0 +1,35 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8893c3fc-9234-5d78-91ce-43fba7c03f8c
+  bundle: staff_member
+  default_langcode: en
+  depends:
+    33d07c56-a7ef-46ec-b912-09426b730d46: taxonomy_term
+    b9b25c86-76a8-4d71-a371-150763c73331: taxonomy_term
+    f47de94c-7da8-5adf-b462-33868438076c: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Ms Sara Okoye
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_school_role:
+    - value: teacher
+  field_subjects:
+    - entity: 33d07c56-a7ef-46ec-b912-09426b730d46
+    - entity: b9b25c86-76a8-4d71-a371-150763c73331
+  field_account:
+    - entity: f47de94c-7da8-5adf-b462-33868438076c
+  field_about:
+    - value: <p>Teaches Social studies and Art at the school.</p>
+      format: content_format

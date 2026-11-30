@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: e6f30385-92d9-50f3-87f9-49ca506aef2c
+  default_langcode: en
+default:
+  name:
+    - value: tom.becker
+  mail:
+    - value: tom.becker@example.com
+  init:
+    - value: tom.becker@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: teacher

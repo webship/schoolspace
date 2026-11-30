@@ -1,0 +1,32 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 89484b89-8850-54f5-853c-e750c30a3a4f
+  bundle: announcement
+  default_langcode: en
+  depends:
+    b80d68c2-b3eb-5ef8-a3c2-da00cf9e0237: node
+    d34a2c42-3ad2-5525-bbd8-de81acd1e54a: node
+    b7990b02-462f-55d7-9aa7-09a7e5c950dc: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Winter concert rehearsals
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>Winter concert rehearsals. More from your class teacher.</p>
+      format: content_format
+  field_classes:
+    - entity: b80d68c2-b3eb-5ef8-a3c2-da00cf9e0237
+    - entity: d34a2c42-3ad2-5525-bbd8-de81acd1e54a
+    - entity: b7990b02-462f-55d7-9aa7-09a7e5c950dc

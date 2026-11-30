@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4da50847-a1d8-59c1-a8f9-93f0f5caf0a1
+  bundle: school_class
+  default_langcode: en
+  depends:
+    bc159299-defa-4334-b35f-d2f2f3f31fb3: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Grade 3
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  path:
+    - alias: /classes/grade-3
+      langcode: en
+  field_grade:
+    - value: 3
+  field_teachers:
+    - entity: bc159299-defa-4334-b35f-d2f2f3f31fb3
+  field_about:
+    - value: '<p>The Grade 3 class. Class teacher: Mr Tom Becker.</p>'
+      format: content_format

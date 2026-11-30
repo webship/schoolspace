@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: f38d255a-57b1-5284-9bb1-d76d832c8429
+  default_langcode: en
+default:
+  name:
+    - value: jane.brown
+  mail:
+    - value: jane.brown@example.com
+  init:
+    - value: jane.brown@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: parent

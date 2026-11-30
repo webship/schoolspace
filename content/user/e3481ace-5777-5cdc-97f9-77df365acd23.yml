@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: e3481ace-5777-5cdc-97f9-77df365acd23
+  default_langcode: en
+default:
+  name:
+    - value: hana.saleh
+  mail:
+    - value: hana.saleh@example.com
+  init:
+    - value: hana.saleh@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: teacher

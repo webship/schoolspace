@@ -1,0 +1,31 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 49c4d14a-7c8a-5234-9e03-52daa21b47d9
+  bundle: material
+  default_langcode: en
+  depends:
+    3c9e7ff2-10ef-42b0-9c55-1cce5b22674b: taxonomy_term
+    5203398f-eea9-5ef2-9f09-31164da5b16b: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Number line poster
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>Number line poster for Grade 2.</p>
+      format: content_format
+  field_subject:
+    - entity: 3c9e7ff2-10ef-42b0-9c55-1cce5b22674b
+  field_classes:
+    - entity: 5203398f-eea9-5ef2-9f09-31164da5b16b

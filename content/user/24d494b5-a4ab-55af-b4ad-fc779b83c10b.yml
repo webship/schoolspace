@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 24d494b5-a4ab-55af-b4ad-fc779b83c10b
+  default_langcode: en
+default:
+  name:
+    - value: emma.clarke
+  mail:
+    - value: emma.clarke@example.com
+  init:
+    - value: emma.clarke@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: headteacher

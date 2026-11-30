@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: fc339ee7-dbfc-5026-9387-3ec68687a990
+  default_langcode: en
+default:
+  name:
+    - value: fadi.nasser
+  mail:
+    - value: fadi.nasser@example.com
+  init:
+    - value: fadi.nasser@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: parent

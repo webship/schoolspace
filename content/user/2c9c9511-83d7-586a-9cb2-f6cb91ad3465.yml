@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 2c9c9511-83d7-586a-9cb2-f6cb91ad3465
+  default_langcode: en
+default:
+  name:
+    - value: mark.smith
+  mail:
+    - value: mark.smith@example.com
+  init:
+    - value: mark.smith@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: parent

@@ -1,0 +1,30 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 36727b39-45a7-5930-b1c4-7ee29366d2f1
+  bundle: student
+  default_langcode: en
+  depends:
+    723980c9-19b1-5ecd-b634-e53c3751fe2f: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Ava Aziz
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_school_class:
+    - entity: 723980c9-19b1-5ecd-b634-e53c3751fe2f
+  field_birth_date:
+    - value: '2013-06-13'
+  field_about:
+    - value: <p>A Grade 7 student.</p>
+      format: content_format

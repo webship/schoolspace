@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: bf7ca4db-989b-5e49-b6e8-406c93905ce7
+  bundle: student
+  default_langcode: en
+  depends:
+    a9b31516-81f1-5981-8835-c16d2fcba803: node
+    e1f06f94-2562-5fa4-8ade-b9e0c0f752fd: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Tariq Odeh
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_school_class:
+    - entity: a9b31516-81f1-5981-8835-c16d2fcba803
+  field_birth_date:
+    - value: '2012-01-12'
+  field_about:
+    - value: <p>A Grade 8 student.</p>
+      format: content_format
+  field_account:
+    - entity: e1f06f94-2562-5fa4-8ade-b9e0c0f752fd

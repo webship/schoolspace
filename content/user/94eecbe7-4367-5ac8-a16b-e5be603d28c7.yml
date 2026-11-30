@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 94eecbe7-4367-5ac8-a16b-e5be603d28c7
+  default_langcode: en
+default:
+  name:
+    - value: ana.silva
+  mail:
+    - value: ana.silva@example.com
+  init:
+    - value: ana.silva@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: teacher

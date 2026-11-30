@@ -1,0 +1,32 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 937decf8-18e3-577b-a28d-44008efba3f0
+  bundle: announcement
+  default_langcode: en
+  depends:
+    b8d4374d-f4e6-509e-81c2-91c2b4702c0e: node
+    65fcfe0a-be4c-5c13-905c-6302e8506da5: node
+    aa83d61d-fd60-5a8c-9287-ba938bf72a55: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Exam timetable for Grades 10 to 12
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>Exam timetable for Grades 10 to 12. More from your class teacher.</p>
+      format: content_format
+  field_classes:
+    - entity: b8d4374d-f4e6-509e-81c2-91c2b4702c0e
+    - entity: 65fcfe0a-be4c-5c13-905c-6302e8506da5
+    - entity: aa83d61d-fd60-5a8c-9287-ba938bf72a55

@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 6a4cfd29-5029-5783-88f7-4ffa80af4250
+  default_langcode: en
+default:
+  name:
+    - value: nour.nasser
+  mail:
+    - value: nour.nasser@example.com
+  init:
+    - value: nour.nasser@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: student

@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 097130a2-db68-572d-b108-c46a11807888
+  bundle: student
+  default_langcode: en
+  depends:
+    4da50847-a1d8-59c1-a8f9-93f0f5caf0a1: node
+    8d75091c-0cec-59e6-b50f-dd620db935d5: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Omar Martin
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_school_class:
+    - entity: 4da50847-a1d8-59c1-a8f9-93f0f5caf0a1
+  field_birth_date:
+    - value: '2017-01-12'
+  field_about:
+    - value: <p>A Grade 3 student.</p>
+      format: content_format
+  field_account:
+    - entity: 8d75091c-0cec-59e6-b50f-dd620db935d5

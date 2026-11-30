@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 4aeef188-fe7d-5c29-bf48-ae3caad956bf
+  default_langcode: en
+default:
+  name:
+    - value: ben.ortiz
+  mail:
+    - value: ben.ortiz@example.com
+  init:
+    - value: ben.ortiz@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: teacher

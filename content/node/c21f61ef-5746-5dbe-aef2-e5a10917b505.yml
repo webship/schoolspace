@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c21f61ef-5746-5dbe-aef2-e5a10917b505
+  bundle: homework
+  default_langcode: en
+  depends:
+    3c9e7ff2-10ef-42b0-9c55-1cce5b22674b: taxonomy_term
+    a9b31516-81f1-5981-8835-c16d2fcba803: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Linear equations practice
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>Linear equations practice. Hand it in to your teacher by the due date; ask the School tutor for hints.</p>
+      format: content_format
+  field_subject:
+    - entity: 3c9e7ff2-10ef-42b0-9c55-1cce5b22674b
+  field_classes:
+    - entity: a9b31516-81f1-5981-8835-c16d2fcba803
+  field_due_date:
+    - value: '2026-12-11'

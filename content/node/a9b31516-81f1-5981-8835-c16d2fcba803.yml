@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a9b31516-81f1-5981-8835-c16d2fcba803
+  bundle: school_class
+  default_langcode: en
+  depends:
+    0869e3c6-b034-423b-9598-657e29632f6e: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Grade 8
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  path:
+    - alias: /classes/grade-8
+      langcode: en
+  field_grade:
+    - value: 8
+  field_teachers:
+    - entity: 0869e3c6-b034-423b-9598-657e29632f6e
+  field_about:
+    - value: '<p>The Grade 8 class. Class teacher: Ms Ana Silva.</p>'
+      format: content_format

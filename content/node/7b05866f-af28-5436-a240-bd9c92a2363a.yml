@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7b05866f-af28-5436-a240-bd9c92a2363a
+  bundle: announcement
+  default_langcode: en
+  depends:
+    58028aa6-2efd-5f85-9ed6-488e3b94376a: node
+    5203398f-eea9-5ef2-9f09-31164da5b16b: node
+    4da50847-a1d8-59c1-a8f9-93f0f5caf0a1: node
+    b80d68c2-b3eb-5ef8-a3c2-da00cf9e0237: node
+    d34a2c42-3ad2-5525-bbd8-de81acd1e54a: node
+    b7990b02-462f-55d7-9aa7-09a7e5c950dc: node
+    723980c9-19b1-5ecd-b634-e53c3751fe2f: node
+    a9b31516-81f1-5981-8835-c16d2fcba803: node
+    4b3c1c4d-5801-5c69-baff-2d611eab67e3: node
+    b8d4374d-f4e6-509e-81c2-91c2b4702c0e: node
+    65fcfe0a-be4c-5c13-905c-6302e8506da5: node
+    aa83d61d-fd60-5a8c-9287-ba938bf72a55: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Sports day next Friday
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>Sports day next Friday. More from your class teacher.</p>
+      format: content_format
+  field_classes:
+    - entity: 58028aa6-2efd-5f85-9ed6-488e3b94376a
+    - entity: 5203398f-eea9-5ef2-9f09-31164da5b16b
+    - entity: 4da50847-a1d8-59c1-a8f9-93f0f5caf0a1
+    - entity: b80d68c2-b3eb-5ef8-a3c2-da00cf9e0237
+    - entity: d34a2c42-3ad2-5525-bbd8-de81acd1e54a
+    - entity: b7990b02-462f-55d7-9aa7-09a7e5c950dc
+    - entity: 723980c9-19b1-5ecd-b634-e53c3751fe2f
+    - entity: a9b31516-81f1-5981-8835-c16d2fcba803
+    - entity: 4b3c1c4d-5801-5c69-baff-2d611eab67e3
+    - entity: b8d4374d-f4e6-509e-81c2-91c2b4702c0e
+    - entity: 65fcfe0a-be4c-5c13-905c-6302e8506da5
+    - entity: aa83d61d-fd60-5a8c-9287-ba938bf72a55

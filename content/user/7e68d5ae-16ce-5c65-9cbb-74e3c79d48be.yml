@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 7e68d5ae-16ce-5c65-9cbb-74e3c79d48be
+  default_langcode: en
+default:
+  name:
+    - value: yusuf.nasser
+  mail:
+    - value: yusuf.nasser@example.com
+  init:
+    - value: yusuf.nasser@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: student

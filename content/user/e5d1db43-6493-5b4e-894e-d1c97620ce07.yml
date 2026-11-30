@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: e5d1db43-6493-5b4e-894e-d1c97620ce07
+  default_langcode: en
+default:
+  name:
+    - value: laila.nasser
+  mail:
+    - value: laila.nasser@example.com
+  init:
+    - value: laila.nasser@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: teacher

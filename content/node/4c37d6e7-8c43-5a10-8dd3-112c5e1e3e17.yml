@@ -1,0 +1,30 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4c37d6e7-8c43-5a10-8dd3-112c5e1e3e17
+  bundle: student
+  default_langcode: en
+  depends:
+    d34a2c42-3ad2-5525-bbd8-de81acd1e54a: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Nora Haddad
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_school_class:
+    - entity: d34a2c42-3ad2-5525-bbd8-de81acd1e54a
+  field_birth_date:
+    - value: '2015-06-13'
+  field_about:
+    - value: <p>A Grade 5 student.</p>
+      format: content_format

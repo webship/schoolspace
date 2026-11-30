@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b7990b02-462f-55d7-9aa7-09a7e5c950dc
+  bundle: school_class
+  default_langcode: en
+  depends:
+    1e14d266-fb43-535c-9123-9c952445b486: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Grade 6
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  path:
+    - alias: /classes/grade-6
+      langcode: en
+  field_grade:
+    - value: 6
+  field_teachers:
+    - entity: 1e14d266-fb43-535c-9123-9c952445b486
+  field_about:
+    - value: '<p>The Grade 6 class. Class teacher: Mr Ben Ortiz.</p>'
+      format: content_format

@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 65815d0c-e4ae-545b-9c05-468fd776c98c
+  default_langcode: en
+default:
+  name:
+    - value: sami.nasser
+  mail:
+    - value: sami.nasser@example.com
+  init:
+    - value: sami.nasser@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: student

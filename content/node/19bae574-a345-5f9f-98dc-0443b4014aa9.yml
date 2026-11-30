@@ -1,0 +1,30 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 19bae574-a345-5f9f-98dc-0443b4014aa9
+  bundle: student
+  default_langcode: en
+  depends:
+    65fcfe0a-be4c-5c13-905c-6302e8506da5: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Leo Aziz
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_school_class:
+    - entity: 65fcfe0a-be4c-5c13-905c-6302e8506da5
+  field_birth_date:
+    - value: '2009-06-13'
+  field_about:
+    - value: <p>A Grade 11 student.</p>
+      format: content_format

@@ -1,0 +1,30 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7a104f65-5249-5cb4-aabc-bf3c224567a2
+  bundle: student
+  default_langcode: en
+  depends:
+    58028aa6-2efd-5f85-9ed6-488e3b94376a: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Lina Haddad
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_school_class:
+    - entity: 58028aa6-2efd-5f85-9ed6-488e3b94376a
+  field_birth_date:
+    - value: '2019-06-13'
+  field_about:
+    - value: <p>A Grade 1 student.</p>
+      format: content_format

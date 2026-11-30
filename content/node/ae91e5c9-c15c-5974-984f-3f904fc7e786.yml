@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ae91e5c9-c15c-5974-984f-3f904fc7e786
+  bundle: student
+  default_langcode: en
+  depends:
+    b8d4374d-f4e6-509e-81c2-91c2b4702c0e: node
+    6a4cfd29-5029-5783-88f7-4ffa80af4250: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Nour Nasser
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_school_class:
+    - entity: b8d4374d-f4e6-509e-81c2-91c2b4702c0e
+  field_birth_date:
+    - value: '2010-01-12'
+  field_about:
+    - value: <p>A Grade 10 student.</p>
+      format: content_format
+  field_account:
+    - entity: 6a4cfd29-5029-5783-88f7-4ffa80af4250

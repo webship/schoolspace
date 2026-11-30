@@ -1,0 +1,30 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9a7c5f9d-ff3e-5ce9-866d-310d3e78f0bf
+  bundle: student
+  default_langcode: en
+  depends:
+    a9b31516-81f1-5981-8835-c16d2fcba803: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Leila Wilson
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_school_class:
+    - entity: a9b31516-81f1-5981-8835-c16d2fcba803
+  field_birth_date:
+    - value: '2012-06-13'
+  field_about:
+    - value: <p>A Grade 8 student.</p>
+      format: content_format

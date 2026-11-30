@@ -1,0 +1,31 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6e6fad65-4508-5b6f-a850-4fe1f21dbf73
+  bundle: material
+  default_langcode: en
+  depends:
+    d3089d3e-29e9-45b5-9000-637de4632be9: taxonomy_term
+    65fcfe0a-be4c-5c13-905c-6302e8506da5: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Python cheat sheet
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>Python cheat sheet for Grade 11.</p>
+      format: content_format
+  field_subject:
+    - entity: d3089d3e-29e9-45b5-9000-637de4632be9
+  field_classes:
+    - entity: 65fcfe0a-be4c-5c13-905c-6302e8506da5

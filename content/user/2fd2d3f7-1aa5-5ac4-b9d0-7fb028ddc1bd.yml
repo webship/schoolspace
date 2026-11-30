@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 2fd2d3f7-1aa5-5ac4-b9d0-7fb028ddc1bd
+  default_langcode: en
+default:
+  name:
+    - value: adam.smith
+  mail:
+    - value: adam.smith@example.com
+  init:
+    - value: adam.smith@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: student

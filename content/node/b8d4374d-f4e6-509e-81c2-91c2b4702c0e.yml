@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b8d4374d-f4e6-509e-81c2-91c2b4702c0e
+  bundle: school_class
+  default_langcode: en
+  depends:
+    bc159299-defa-4334-b35f-d2f2f3f31fb3: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Grade 10
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  path:
+    - alias: /classes/grade-10
+      langcode: en
+  field_grade:
+    - value: 10
+  field_teachers:
+    - entity: bc159299-defa-4334-b35f-d2f2f3f31fb3
+  field_about:
+    - value: '<p>The Grade 10 class. Class teacher: Mr Tom Becker.</p>'
+      format: content_format

@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 97b3f49a-9266-58ec-8f0e-312af3db1682
+  bundle: homework
+  default_langcode: en
+  depends:
+    3c9e7ff2-10ef-42b0-9c55-1cce5b22674b: taxonomy_term
+    58028aa6-2efd-5f85-9ed6-488e3b94376a: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Count to 100 in tens
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>Count to 100 in tens. Hand it in to your teacher by the due date; ask the School tutor for hints.</p>
+      format: content_format
+  field_subject:
+    - entity: 3c9e7ff2-10ef-42b0-9c55-1cce5b22674b
+  field_classes:
+    - entity: 58028aa6-2efd-5f85-9ed6-488e3b94376a
+  field_due_date:
+    - value: '2026-12-08'

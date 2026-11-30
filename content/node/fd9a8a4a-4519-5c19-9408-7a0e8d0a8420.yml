@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: fd9a8a4a-4519-5c19-9408-7a0e8d0a8420
+  bundle: homework
+  default_langcode: en
+  depends:
+    33d07c56-a7ef-46ec-b912-09426b730d46: taxonomy_term
+    aa83d61d-fd60-5a8c-9287-ba938bf72a55: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: 'Essay: a city that changed history'
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: '<p>Essay: a city that changed history. Hand it in to your teacher by the due date; ask the School tutor for hints.</p>'
+      format: content_format
+  field_subject:
+    - entity: 33d07c56-a7ef-46ec-b912-09426b730d46
+  field_classes:
+    - entity: aa83d61d-fd60-5a8c-9287-ba938bf72a55
+  field_due_date:
+    - value: '2026-12-16'
