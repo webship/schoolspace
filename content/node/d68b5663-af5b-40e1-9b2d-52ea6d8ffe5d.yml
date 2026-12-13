@@ -37,7 +37,6 @@ default:
     -
       value: '<p>A good story has a beginning, a problem in the middle and an end where the problem is solved. Give your character something they want.</p>'
       format: content_format
-      summary: ''
   field_classes:
     -
       entity: df919108-08f6-45dd-b5c6-6d4461a104a4

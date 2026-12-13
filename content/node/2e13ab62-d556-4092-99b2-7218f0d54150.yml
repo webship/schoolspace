@@ -38,7 +38,6 @@ default:
     -
       value: '<p>Shade one half of each shape, then one quarter. Write the fraction under each one.</p>'
       format: content_format
-      summary: ''
   field_classes:
     -
       entity: df919108-08f6-45dd-b5c6-6d4461a104a4
