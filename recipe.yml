@@ -2,17 +2,20 @@ name: 'School Space'
 description: 'A private home on the web for a school: its classes, students and staff, the learning materials and homework of each class, and an avatar tutor that helps students learn at home and in class, and sends them to their teachers.'
 type: Site
 recipes:
-  - drupal_cms_site_template_base
-  # Drupal CMS's AI: AI agents, the AI dashboard, alt text, and the choice
-  # of amazee.ai, OpenAI or Anthropic as the provider.
-  - drupal_cms_ai
+  # Drupal core's administrator and content editor roles, the modules it
+  # recommends for maintenance and performance, and the Basic HTML text
+  # format of the space's content.
+  - core/recipes/administrator_role
+  - core/recipes/content_editor_role
+  - core/recipes/core_recommended_maintenance
+  - core/recipes/core_recommended_performance
+  - core/recipes/basic_html_format_editor
   # Webpage: the Webpage content type for the space's public and simple
   # pages, built with Display Builder, and a contact form.
   - modules/contrib/webpage/recipes/default
 # Every module whose configuration an action below changes is listed: recipe
 # validation does not count modules that come in as dependencies.
 install:
-  - klaro
   - block
   - datetime
   - file
@@ -37,6 +40,9 @@ install:
   - display_builder
   - webdashboard
   - toolbar
+  # Gin, the theme of the whole space, and its log-in page.
+  - gin
+  - gin_login
 config:
   strict: false
   import:
@@ -45,21 +51,12 @@ config:
     display_builder:
       - display_builder.profile.default
   actions:
-    # The guide is the space's chat, for administrators too: Drupal AI's
-    # own Assistant chat is turned off. Drupal AI wires one chat a page, so
-    # with both, the guide would not start.
-    block.block.ai_chatbot:
-      setStatus: false
-    # The guide is how the space works: its chat loads without asking.
-    klaro.klaro_app.deepchat:
-      setProperties:
-        default: true
-        required: true
     # The administration theme, Gin, is the theme of the whole space: the
     # school's pages and the forms teachers use look the same.
     system.theme:
       simpleConfigUpdate:
         default: gin
+        admin: gin
     # The School Space logo and colors (Avatar Space), and the toolbar at the
     # top: the left of the page is the tutor's chat.
     gin.settings:
@@ -81,15 +78,7 @@ config:
         # The school's pages are private: people who are not signed in are
         # asked to sign in.
         page.403: /user/login
-    # Drupal CMS puts every new content type under the editorial workflow,
-    # where it starts as a draft. A school's classes, materials and homework
-    # are published as they are saved: the site starts with Page alone in
-    # the workflow. School Space is a site template, for a new site.
-    workflows.workflow.basic_editorial:
-      setProperties:
-        type_settings.entity_types.node:
-          - page
-    # Drupal CMS's content editors have a dashboard too. Administrators see
+    # The content editors have a dashboard too. Administrators see
     # every dashboard, theirs first.
     ?user.role.content_editor:
       grantPermissions:
@@ -104,10 +93,11 @@ config:
     webdashboard.settings:
       simpleConfigUpdate:
         redirect_after_login: true
+    # The space is private: people who are not signed in have no
+    # permissions, and are asked to sign in.
     user.role.anonymous:
       setProperties:
-        permissions:
-          - 'use klaro'
+        permissions: []
     user.role.headteacher:
       createIfNotExists:
         id: headteacher

@@ -33,4 +33,4 @@ default:
   body:
     -
       value: '<p>Every class visits the library each day this week. Bring a book you love to share with your class.</p>'
-      format: content_format
+      format: basic_html

@@ -25,7 +25,7 @@ default:
     - value: true
   body:
     - value: <p>Exam timetable for Grades 10 to 12. More from your class teacher.</p>
-      format: content_format
+      format: basic_html
   field_classes:
     - entity: b8d4374d-f4e6-509e-81c2-91c2b4702c0e
     - entity: 65fcfe0a-be4c-5c13-905c-6302e8506da5

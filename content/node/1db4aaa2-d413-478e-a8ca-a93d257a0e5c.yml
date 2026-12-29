@@ -35,7 +35,7 @@ default:
   field_about:
     -
       value: '<p>Loves music and drawing. Remembers things best with songs and rhymes.</p>'
-      format: content_format
+      format: basic_html
   field_birth_date:
     -
       value: '2017-09-10'

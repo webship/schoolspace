@@ -28,4 +28,4 @@ default:
     - entity: e2cf9e55-2439-502c-99a0-196a7facd40f
   field_about:
     - value: <p>Teaching assistant at the school.</p>
-      format: content_format
+      format: basic_html

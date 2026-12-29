@@ -24,7 +24,7 @@ default:
     - value: true
   body:
     - value: '<p>Plant growth diary: week 1. Hand it in to your teacher by the due date; ask the School tutor for hints.</p>'
-      format: content_format
+      format: basic_html
   field_subject:
     - entity: 8a39ae6c-1f9c-487b-918d-f1b21236aa52
   field_classes:

@@ -30,4 +30,4 @@ default:
     - entity: c7b9c219-fd3c-4e8b-86dc-1567a630264a
   field_about:
     - value: '<p>The Grade 9 class. Class teacher: Mr David Kim.</p>'
-      format: content_format
+      format: basic_html

@@ -28,7 +28,7 @@ default:
       langcode: en
   field_about:
     - value: <p>Teaches mathematics and science in Grade 5. Ask him about the planets.</p>
-      format: content_format
+      format: basic_html
   field_school_role:
     - value: teacher
   field_subjects:

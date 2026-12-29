@@ -35,7 +35,7 @@ default:
   field_about:
     -
       value: '<p>Loves space and football. Finds fractions hard and learns best with drawings and examples.</p>'
-      format: content_format
+      format: basic_html
   field_birth_date:
     -
       value: '2016-03-14'

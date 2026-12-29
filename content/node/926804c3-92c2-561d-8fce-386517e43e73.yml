@@ -24,7 +24,7 @@ default:
     - value: true
   body:
     - value: <p>Write a program that sorts names. Hand it in to your teacher by the due date; ask the School tutor for hints.</p>
-      format: content_format
+      format: basic_html
   field_subject:
     - entity: d3089d3e-29e9-45b5-9000-637de4632be9
   field_classes:

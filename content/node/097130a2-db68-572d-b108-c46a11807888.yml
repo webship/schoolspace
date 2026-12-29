@@ -28,6 +28,6 @@ default:
     - value: '2017-01-12'
   field_about:
     - value: <p>A Grade 3 student.</p>
-      format: content_format
+      format: basic_html
   field_account:
     - entity: 8d75091c-0cec-59e6-b50f-dd620db935d5

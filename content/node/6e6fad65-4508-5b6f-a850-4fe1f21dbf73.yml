@@ -24,7 +24,7 @@ default:
     - value: true
   body:
     - value: <p>Python cheat sheet for Grade 11.</p>
-      format: content_format
+      format: basic_html
   field_subject:
     - entity: d3089d3e-29e9-45b5-9000-637de4632be9
   field_classes:

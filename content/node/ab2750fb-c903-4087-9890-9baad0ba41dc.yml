@@ -35,7 +35,7 @@ default:
   field_about:
     -
       value: '<p>Reads a lot and writes stories. Shy when speaking in class; likes to think first.</p>'
-      format: content_format
+      format: basic_html
   field_birth_date:
     -
       value: '2016-07-02'

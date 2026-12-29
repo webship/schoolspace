@@ -36,7 +36,7 @@ default:
   body:
     -
       value: '<p>A fraction is a part of a whole. Cut a pizza into 4 equal parts: each part is one quarter, and 2 quarters make one half.</p>'
-      format: content_format
+      format: basic_html
   field_classes:
     -
       entity: df919108-08f6-45dd-b5c6-6d4461a104a4

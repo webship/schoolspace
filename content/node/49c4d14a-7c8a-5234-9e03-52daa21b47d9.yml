@@ -24,7 +24,7 @@ default:
     - value: true
   body:
     - value: <p>Number line poster for Grade 2.</p>
-      format: content_format
+      format: basic_html
   field_subject:
     - entity: 3c9e7ff2-10ef-42b0-9c55-1cce5b22674b
   field_classes:

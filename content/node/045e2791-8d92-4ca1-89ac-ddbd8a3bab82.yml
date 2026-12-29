@@ -37,7 +37,7 @@ default:
   body:
     -
       value: '<p>Practise the 6, 7 and 8 times tables for ten minutes each day. Ask someone at home to quiz you.</p>'
-      format: content_format
+      format: basic_html
   field_classes:
     -
       entity: f8c32d35-c067-4ca9-8d2c-2982335fb7ef

@@ -28,7 +28,7 @@ default:
       langcode: en
   field_about:
     - value: <p>Teaches physical education and music, and leads the school choir.</p>
-      format: content_format
+      format: basic_html
   field_school_role:
     - value: teacher
   field_subjects:

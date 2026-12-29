@@ -24,7 +24,7 @@ default:
     - value: true
   body:
     - value: <p>Everyday phrases list for Grade 9.</p>
-      format: content_format
+      format: basic_html
   field_subject:
     - entity: 64400c02-5d80-4c9a-8d73-346a32fc30ce
   field_classes:

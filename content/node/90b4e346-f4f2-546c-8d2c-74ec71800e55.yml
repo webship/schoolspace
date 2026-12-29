@@ -24,7 +24,7 @@ default:
     - value: true
   body:
     - value: <p>Read a short story and draw the ending. Hand it in to your teacher by the due date; ask the School tutor for hints.</p>
-      format: content_format
+      format: basic_html
   field_subject:
     - entity: 0c1ac997-3bfd-4537-8a86-f543111be50b
   field_classes:

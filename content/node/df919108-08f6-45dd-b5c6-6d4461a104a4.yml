@@ -36,7 +36,7 @@ default:
   field_about:
     -
       value: '<p>This term: fractions, the solar system, and writing short stories.</p>'
-      format: content_format
+      format: basic_html
   field_grade:
     -
       value: 5

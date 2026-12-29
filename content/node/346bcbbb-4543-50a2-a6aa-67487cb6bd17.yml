@@ -32,4 +32,4 @@ default:
     - entity: 4a357667-3f9d-554a-ab6e-f04023925fba
   field_about:
     - value: <p>Teaches Mathematics and Computing at the school.</p>
-      format: content_format
+      format: basic_html

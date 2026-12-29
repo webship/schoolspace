@@ -36,7 +36,7 @@ default:
   body:
     -
       value: '<p>A plant needs light, water, air and warmth to grow. Its roots drink water, and its leaves use sunlight to make food.</p>'
-      format: content_format
+      format: basic_html
   field_classes:
     -
       entity: f8c32d35-c067-4ca9-8d2c-2982335fb7ef

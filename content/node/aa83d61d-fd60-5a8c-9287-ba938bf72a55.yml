@@ -30,4 +30,4 @@ default:
     - entity: 9bfdd211-e2f8-5704-938c-07a10b5fb414
   field_about:
     - value: '<p>The Grade 12 class. Class teacher: Ms Laila Nasser.</p>'
-      format: content_format
+      format: basic_html

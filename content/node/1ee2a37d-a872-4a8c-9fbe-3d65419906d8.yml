@@ -26,7 +26,7 @@ default:
       langcode: en
   field_about:
     - value: <p>The headteacher. Her door is open on Monday mornings for students and families.</p>
-      format: content_format
+      format: basic_html
   field_school_role:
     - value: headteacher
   field_account:

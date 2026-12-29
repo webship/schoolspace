@@ -36,7 +36,7 @@ default:
   body:
     -
       value: '<p>A times table is counting in equal steps. The 5 times table goes 5, 10, 15, 20: every answer ends in 5 or 0.</p>'
-      format: content_format
+      format: basic_html
   field_classes:
     -
       entity: f8c32d35-c067-4ca9-8d2c-2982335fb7ef

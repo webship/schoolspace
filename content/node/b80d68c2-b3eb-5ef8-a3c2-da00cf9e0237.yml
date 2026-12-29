@@ -30,4 +30,4 @@ default:
     - entity: 346bcbbb-4543-50a2-a6aa-67487cb6bd17
   field_about:
     - value: '<p>The Grade 4 class. Class teacher: Mr Omar Haddad.</p>'
-      format: content_format
+      format: basic_html

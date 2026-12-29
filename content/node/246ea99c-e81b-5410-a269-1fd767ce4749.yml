@@ -28,6 +28,6 @@ default:
     - value: '2019-01-12'
   field_about:
     - value: <p>A Grade 1 student.</p>
-      format: content_format
+      format: basic_html
   field_account:
     - entity: 2fd2d3f7-1aa5-5ac4-b9d0-7fb028ddc1bd

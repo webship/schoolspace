@@ -30,4 +30,4 @@ default:
     - entity: 4aeef188-fe7d-5c29-bf48-ae3caad956bf
   field_about:
     - value: <p>Teaches Science at the school.</p>
-      format: content_format
+      format: basic_html

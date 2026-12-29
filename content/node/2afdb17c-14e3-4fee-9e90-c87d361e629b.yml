@@ -33,4 +33,4 @@ default:
   body:
     -
       value: '<p>Bring your project to the hall on 12 March at 9:00. Families are welcome from 14:00.</p>'
-      format: content_format
+      format: basic_html

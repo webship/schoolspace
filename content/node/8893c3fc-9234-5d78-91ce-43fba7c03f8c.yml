@@ -32,4 +32,4 @@ default:
     - entity: f47de94c-7da8-5adf-b462-33868438076c
   field_about:
     - value: <p>Teaches Social studies and Art at the school.</p>
-      format: content_format
+      format: basic_html

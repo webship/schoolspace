@@ -30,4 +30,4 @@ default:
     - entity: 1e14d266-fb43-535c-9123-9c952445b486
   field_about:
     - value: '<p>The Grade 6 class. Class teacher: Mr Ben Ortiz.</p>'
-      format: content_format
+      format: basic_html

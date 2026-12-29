@@ -37,7 +37,7 @@ default:
   body:
     -
       value: '<p>Plant a bean in a cup of soil, water it, and draw it every two days. What changes first?</p>'
-      format: content_format
+      format: basic_html
   field_classes:
     -
       entity: f8c32d35-c067-4ca9-8d2c-2982335fb7ef

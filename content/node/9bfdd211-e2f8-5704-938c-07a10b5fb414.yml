@@ -32,4 +32,4 @@ default:
     - entity: e5d1db43-6493-5b4e-894e-d1c97620ce07
   field_about:
     - value: <p>Teaches English and Languages at the school.</p>
-      format: content_format
+      format: basic_html

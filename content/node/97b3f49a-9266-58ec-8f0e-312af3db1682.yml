@@ -24,7 +24,7 @@ default:
     - value: true
   body:
     - value: <p>Count to 100 in tens. Hand it in to your teacher by the due date; ask the School tutor for hints.</p>
-      format: content_format
+      format: basic_html
   field_subject:
     - entity: 3c9e7ff2-10ef-42b0-9c55-1cce5b22674b
   field_classes:

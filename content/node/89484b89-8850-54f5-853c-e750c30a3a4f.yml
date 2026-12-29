@@ -25,7 +25,7 @@ default:
     - value: true
   body:
     - value: <p>Winter concert rehearsals. More from your class teacher.</p>
-      format: content_format
+      format: basic_html
   field_classes:
     - entity: b80d68c2-b3eb-5ef8-a3c2-da00cf9e0237
     - entity: d34a2c42-3ad2-5525-bbd8-de81acd1e54a

@@ -1,6 +1,6 @@
 # School Space
 
-A private home on the web for a school, with an avatar tutor that helps students learn at home and in class. A Drupal CMS site template.
+A private home on the web for a school, with an avatar tutor that helps students learn at home and in class. A Drupal site template, for Drupal core and drupal/website.
 
 Part of Webship, maintained on drupal.org: https://www.drupal.org/project/schoolspace
 (mirror: https://github.com/webship/schoolspace).
@@ -34,7 +34,7 @@ into `settings.php`: DDEV owns the database connection.
   `tests/step-definitions`. Run it against a site with `yarn install` and
   `LAUNCH_URL=https://example.ddev.site yarn test`; the accounts it logs in
   as come from the environment (see `cucumber.js`), never from the code.
-- The `functional-testing (Drupal CMS)` CI job builds a fresh Drupal CMS with
+- The `functional-testing (Drupal core)` CI job builds a fresh Drupal core with
   this project and runs the suite. A merge request is ready when it is green.
 
 ## Issues and merge requests

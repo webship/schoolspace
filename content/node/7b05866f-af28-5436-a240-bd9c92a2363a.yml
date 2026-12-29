@@ -34,7 +34,7 @@ default:
     - value: true
   body:
     - value: <p>Sports day next Friday. More from your class teacher.</p>
-      format: content_format
+      format: basic_html
   field_classes:
     - entity: 58028aa6-2efd-5f85-9ed6-488e3b94376a
     - entity: 5203398f-eea9-5ef2-9f09-31164da5b16b

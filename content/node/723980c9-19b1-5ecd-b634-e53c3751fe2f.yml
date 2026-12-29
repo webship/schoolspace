@@ -30,4 +30,4 @@ default:
     - entity: 8893c3fc-9234-5d78-91ce-43fba7c03f8c
   field_about:
     - value: '<p>The Grade 7 class. Class teacher: Ms Sara Okoye.</p>'
-      format: content_format
+      format: basic_html
