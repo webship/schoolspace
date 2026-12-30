@@ -2,11 +2,15 @@ aiko
 amazee
 amazeeio
 behaviour
+clinicchat
+clubchat
 deepchat
+devchat
 Druplicon
 echoai
 elevenlabs
 fadi
+familyspace
 flyp
 haddad
 hana
@@ -15,6 +19,7 @@ infobars
 karim
 khalil
 luca
+mglaman
 Natshah
 nodesource
 okoye
@@ -27,4 +32,5 @@ saleh
 swiftshader
 tanaka
 webdashboard
+webform
 webship

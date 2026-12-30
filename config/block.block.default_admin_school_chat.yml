@@ -11,7 +11,7 @@ dependencies:
     - ai_chatbot
     - user
   theme:
-    - gin
+    - default_admin
 # The chat panel (AI Avatar): what to ask first, quick replies, and the
 # subjects as topics.
 third_party_settings:
@@ -27,8 +27,8 @@ third_party_settings:
       - 'Give me a hint'
       - 'Tell me more'
     topics: subject
-id: gin_school_chat
-theme: gin
+id: default_admin_school_chat
+theme: default_admin
 region: pre_content
 weight: 0
 provider: null

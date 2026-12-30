@@ -51,7 +51,7 @@ avatar and its AI: the chat is shown only to people who are logged in.
 
 ## Install
 
-School Space installs on Drupal core, or on the [Website](https://www.drupal.org/project/website)
+School Space installs on Drupal core 11.5 or 12, or on the [Website](https://www.drupal.org/project/website)
 project template (`drupal/website`); it can also be chosen in the Drupal CMS
 installer. Until its
 modules have stable releases, the template comes from its development release,
@@ -65,8 +65,25 @@ composer create-project drupal/recommended-project my-space
 cd my-space
 composer config minimum-stability dev
 composer config prefer-stable true
-composer require drupal/schoolspace:1.0.x-dev drush/drush
-vendor/bin/drush site:install ../recipes/schoolspace
+composer require drupal/schoolspace:1.0.x-dev
+```
+
+On Drupal 12, some contrib modules of the space have no Drupal 12 release
+yet: take them as the Website project template does, with Composer Drupal
+Lenient and Webship Patches, before the `composer require` above:
+
+```bash
+composer config --json extra.drupal-lenient.allowed-list '["drupal/ai_provider_anthropic","drupal/ai_provider_openai","drupal/field_group","drupal/gemini_provider","drupal/grok","drupal/smart_trim","drupal/webform"]'
+composer require mglaman/composer-drupal-lenient webship/patches
+```
+
+Then install Drupal with the Minimal profile (in the browser, or on Drupal
+11.5 with Drush 13: `composer require drush/drush:^13` and
+`vendor/bin/drush site:install minimal`) and apply the template with
+Drupal's own command line:
+
+```bash
+vendor/bin/dr recipe:apply ../recipes/schoolspace
 ```
 
 On Website, choose **School Space** among the site templates of the Webship
@@ -79,12 +96,11 @@ composer require drupal/schoolspace:1.0.x-dev
 vendor/bin/drush site:install webship installer_site_template_form.add_ons=schoolspace
 ```
 
-On Drupal core, the recipe path of `site:install` is relative to the Drupal
-root (`web/`).
+The recipe path of `recipe:apply` is relative to the Drupal root (`web/`).
 
-The site opens in Gin, front and back, in the school's colors and logo, with
-the toolbar at the top and the School tutor's chat docked on the left of every
-page (on a phone, in the page).
+The site opens in Default Admin, Drupal core's administration theme, front
+and back, in the school's colors and logo, with the Navigation sidebar and the School tutor's chat docked beside it on
+every page (on a phone, in the page).
 
 ## The School tutor
 
@@ -106,7 +122,7 @@ at *Structure » Avatars*). It talks to children as a tutor: it explains step by
 
 The guide's chat needs one chat provider of Drupal AI. The template brings
 these with Composer, and installs none of them, so pick one under
-*Extend* (or `drush en <module>`), add its key under *Configuration > System >
+*Extend* (or `vendor/bin/dr ex:install <module>`), add its key under *Configuration > System >
 Keys*, and choose its models under *Configuration > AI > AI Default Settings*:
 
 - amazee.io (`ai_provider_amazeeio`)
@@ -134,7 +150,7 @@ The template comes with a small school to try it with: a class for each grade
 from 1 to 12, two students in each, the staff (a headteacher, teachers, a
 counselor and teaching assistants), homework, materials and announcements.
 
-Test users, with no password: log in as one with `drush uli NAME`, or set a
+Test users, with no password: log in as one with `vendor/bin/dr user:login --name=NAME`, or set a
 password first. Delete them, or block them, before the school goes live.
 
 - Headteacher: `emma.clarke`
@@ -142,7 +158,7 @@ password first. Delete them, or block them, before the school goes live.
   `laila.nasser`, `ben.ortiz`, `sara.okoye`; teaching assistants `hana.saleh`
   and `leo.park`; counselor `priya.shah`
 - Students (one per grade), such as `rami.martin` and `karim.smith`
-  (`drush user:list --roles=student` lists them all)
+  (*People*, filtered by the Student role, lists them all)
 - Parents: `rania.khalil`, `mark.smith`, `huda.haddad`, `jane.brown`,
   `fadi.nasser`, `luca.rossi`
 
@@ -160,7 +176,7 @@ content the teacher may also make by hand, and the tutor asks for a yes first
 
 ## Requirements
 
-Drupal core 11.4 or 12, or the [Website](https://www.drupal.org/project/website) project template;
+Drupal core 11.5 or 12, or the [Website](https://www.drupal.org/project/website) project template;
 [Drupal AI](https://www.drupal.org/project/ai),
 [Avatar](https://www.drupal.org/project/avatar), [AI Avatar](https://www.drupal.org/project/ai_avatar),
 [Avatar Space](https://www.drupal.org/project/avatar_space), [Web Dashboard](https://www.drupal.org/project/webdashboard)

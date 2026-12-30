@@ -39,9 +39,10 @@ install:
   # The dashboards, built with Display Builder.
   - display_builder
   - webdashboard
-  - toolbar
-  # Gin, the theme of the whole space, and its log-in page.
-  - gin
+  # Navigation, the administration sidebar, Default Admin, the theme of the
+  # whole space, and Gin Login for its log-in page.
+  - navigation
+  - default_admin
   - gin_login
 config:
   strict: false
@@ -51,21 +52,17 @@ config:
     display_builder:
       - display_builder.profile.default
   actions:
-    # The administration theme, Gin, is the theme of the whole space: the
-    # school's pages and the forms teachers use look the same.
+    # Default Admin, Drupal core's administration theme, is the theme of the
+    # whole space: the school's pages and the forms teachers use look the same.
     system.theme:
       simpleConfigUpdate:
-        default: gin
-        admin: gin
+        default: default_admin
+        admin: default_admin
     # The School Space logo and colors (Avatar Space), and the toolbar at the
     # top: the left of the page is the tutor's chat.
-    gin.settings:
+    default_admin.settings:
       brandSpace: school
-      simpleConfigUpdate:
-        classic_toolbar: horizontal
     avatar_space.settings:
-      simpleConfigUpdate:
-        top_toolbar: true
       # Students are private: the staff with "View private people" and the
       # student themselves (through the account their profile links to)
       # see a student's profile, and so does School tutor for them.
@@ -111,7 +108,7 @@ config:
         - 'can view school_headteacher webdashboard'
         - 'access content'
         - 'access content overview'
-        - 'access toolbar'
+        - 'access navigation'
         - 'view private people'
         - 'talk to avatars'
         - 'use avatar cameras'
@@ -148,7 +145,7 @@ config:
         - 'can view school_teacher webdashboard'
         - 'access content'
         - 'access content overview'
-        - 'access toolbar'
+        - 'access navigation'
         - 'view private people'
         - 'talk to avatars'
         - 'use avatar cameras'
